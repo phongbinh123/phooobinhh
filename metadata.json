@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Copy of FFridge - Smart Kitchen Assistant",
+  "description": "Your AI-powered fridge manager. Scan groceries, track inventory, and generate recipes instantly with Gemini.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
